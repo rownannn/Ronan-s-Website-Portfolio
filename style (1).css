@@ -288,7 +288,7 @@ a:hover {
   }
 }
 
-/* Keep the faculty evaluation continuation page upright in its card and preview. */
-img[src$="faculty-evaluation-page-2.webp"] {
+/* Keep the final evaluation continuation page upright in its card and preview. */
+img[src$="final-evaluation-page-2.webp"] {
   transform: rotate(180deg);
 }
