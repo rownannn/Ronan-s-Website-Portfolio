@@ -269,7 +269,7 @@ a:hover {
   justify-content: center;
   gap: var(--space-sm);
   font-size: 0.85rem;
-  flex-wrap: nowrap; /* forces all items to stay on one line instead of wrapping */
+  flex-wrap: wrap; /* allows the additional navigation link to fit on small screens */
   }
 
   /* Mobile header is taller (wraps to 2 lines), so it needs a
@@ -286,4 +286,9 @@ a:hover {
   .profile-text h1 {
     font-size: 1.75rem;
   }
+}
+
+/* Keep the faculty evaluation continuation page upright in its card and preview. */
+img[src$="faculty-evaluation-page-2.webp"] {
+  transform: rotate(180deg);
 }
